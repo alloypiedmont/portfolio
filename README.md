@@ -1,11 +1,6 @@
 # Research Analyst
 
-### Technical Skills: SQL, R Studio, Tablaeu, Excel
-
-## Certifications
-
-Data Analyst in R | DataCamp
-- This certification is widely recognized in the industry and is considered equivalent to two years of hands-on experience in the field.
+### Technical Skills: SQL, R Studio, Tablaeu, Excel, GIS
 
 ## Education
 **North Carolina State University** | Raleigh, NC  
@@ -17,6 +12,11 @@ Concentration: Assessment & Analytics
 *B.S. in Integrative Animal Biology, Cum Laude*  
 Minors: Environmental Policy and Anthropology  
 *2018–2022*
+
+## Certifications
+
+Data Analyst in R | DataCamp
+- This certification is widely recognized in the industry and is considered equivalent to two years of hands-on experience in the field.
 
 ## Work Experience
 
@@ -53,9 +53,14 @@ Minors: Environmental Policy and Anthropology
 - During the pandemic, received immunization training and administered COVID-19 vaccines to adults and children, ensuring safe and effective patient care
 
 ## Projects
+
+- CAFO Density & Surface-Water Quality Analysis: In this project, I used GIS-based spatial analysis to examine the relationship between Concentrated Animal Feeding Operation (CAFO) density and surface-water quality across eastern North Carolina in 2021. I analyzed 1,842 fecal-coliform measurements across 104 monitoring stations and explored spatial patterns using a five-mile search radius to estimate CAFO density. The analysis revealed a very weak linear relationship between CAFO density and mean fecal-coliform concentrations (R² = 0.01). Take a look at my interactive map below!
+
+You can explore my interactive ArcGIS map using [this link](https://experience.arcgis.com/experience/79fb9fe04962464c9743e5f3d7535aad) :)
+
 - Pens & Printers Marketing Success Analysis: In this project, I analyzed a dataset from a fictional company that sells pens and printers. Using R, I cleaned and processed the data, performed exploratory data analysis (EDA), and built various visualizations to uncover key sales trends and patterns. Take a look at my work below!
 
-You can view my Jupyter notebook hosted on GitHub using [this link](https://nbviewer.jupyter.org/github/alloypiedmont/portfolio/blob/main/notebook.ipynb) :)
+You can view my Jupyter notebook hosted on GitHub using [this link](https://nbviewer.jupyter.org/github/alloypiedmont/portfolio/blob/main/notebook.ipynb) 
 
 ## Coming soon...
 - Who Croaked? A FL frog call identifying app. Don't frog-et to check back in soon!
