@@ -21,7 +21,7 @@ Minors: Environmental Policy and Anthropology
 ## Work Experience
 
 **Graduate Assistant @ NCSU**
-- Researching health impacts and risk perception of residents of areas that face frequent flooding, specifically Carolina Beach and Beaufort, NC
+- Researching health impacts and risk perception of residents living in coastal areas that face frequent flooding, specifically Carolina Beach and Beaufort, NC
 
 **Staff Environmental Scientist II @ Southwest Florida Water Management District**
 - Evaluate annual environmental reports and historical monitoring data to assess potential impacts of water use on natural resources
