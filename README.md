@@ -26,7 +26,7 @@ Recently, I’ve developed a strong passion for analytics and data storytelling.
 
 - CAFO Density & Surface-Water Quality Analysis: In this project, I used GIS-based spatial analysis to examine the relationship between Concentrated Animal Feeding Operation (CAFO) density and surface-water quality across eastern North Carolina in 2021. I analyzed 1,842 fecal-coliform measurements across 104 monitoring stations and explored spatial patterns using a five-mile search radius to estimate CAFO density. The analysis revealed a very weak linear relationship between CAFO density and mean fecal-coliform concentrations (R² = 0.01). Take a look at my interactive map below!
 
-You can explore my interactive ArcGIS map using [this link](https://experience.arcgis.com/experience/79fb9fe04962464c9743e5f3d7535aad) :)
+You can explore my interactive ArcGIS map using [this link](https://experience.arcgis.com/experience/79fb9fe04962464c9743e5f3d7535aad) 
 
 - Pens & Printers Marketing Success Analysis: In this project, I analyzed a dataset from a fictional company that sells pens and printers. Using R, I cleaned and processed the data, performed exploratory data analysis (EDA), and built various visualizations to uncover key sales trends and patterns. Take a look at my work below!
 
