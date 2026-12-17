@@ -8,9 +8,15 @@ Data Analyst in R | DataCamp
 - This certification is widely recognized in the industry and is considered equivalent to two years of hands-on experience in the field.
 
 ## Education
-Natural Resources, MS with Concentration in Assessments and Analytics | North Carolina State University, Raleigh (in progress)
+**North Carolina State University** | Raleigh, NC  
+*M.S. in Natural Resources*  
+Concentration: Assessment & Analytics  
+*In Progress*
 
-Integrative Biology, BSc with Double Minor in Anthropology and Environmental Sciences/Policy | University of South Florida, Tampa
+**University of South Florida** | Tampa, FL  
+*B.S. in Integrative Animal Biology, Cum Laude*  
+Minors: Environmental Policy and Anthropology  
+*2018–2022*
 
 ## Work Experience
 
