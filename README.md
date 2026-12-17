@@ -9,6 +9,7 @@ Data Analyst in R | DataCamp
 
 ## Education
 Natural Resources, MS with Concentration in Assessments and Analytics | North Carolina State University, Raleigh (in progress)
+
 Integrative Biology, BSc with Double Minor in Anthropology and Environmental Sciences/Policy | University of South Florida, Tampa
 
 ## Work Experience
