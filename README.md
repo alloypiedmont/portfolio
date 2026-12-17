@@ -8,9 +8,18 @@ Data Analyst in R | DataCamp
 - This certification is widely recognized in the industry and is considered equivalent to two years of hands-on experience in the field.
 
 ## Education
+Natural Resources, MS with Concentration in Assessments and Analytics | North Carolina State University, Raleigh (in progress)
 Integrative Biology, BSc with Double Minor in Anthropology and Environmental Sciences/Policy | University of South Florida, Tampa
 
 ## Work Experience
+
+**Graduate Assistant @ NCSU**
+- Researching health impacts and risk perception of residents of areas that face frequent flooding, specifically Carolina Beach and Beaufort, NC
+
+**Staff Environmental Scientist II @ Southwest Florida Water Management District**
+- Evaluate annual environmental reports and historical monitoring data to assess potential impacts of water use on natural resources
+- Reviewing environmental conditions, analyzing trends in hydrologic and ecological reports, and supporting water use permitting decisions through site visits
+  
 **Biological Sciences Technician @ U.S. Forest Service**
 - Input and managed biological data in federal databases (NRM, AQS) for use in conservation and policy decision-making
 - Analyzed species population data and conducted surveys for listed, imperiled or endangered species
@@ -22,7 +31,7 @@ Integrative Biology, BSc with Double Minor in Anthropology and Environmental Sci
   
 **Ecological Specialist @ Flatwoods, a Verdantis Company**
 - Collected and analyzed ecological data for species surveys, supporting the development of environmental management plans
-- Used statistical models to assess habitat qualiyu and population trends, contributing to sustainability reports for client projects
+- Used statistical models to assess habitat quality and population trends, contributing to sustainability reports for client projects
 
 **Intern @ Wildlands Conservation Nonprofit**
 - Unpaid internship for a nonprofit organization that directly deals with land management, conservation, education, and directed research
